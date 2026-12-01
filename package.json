@@ -1,6 +1,6 @@
 {
   "name": "provenlab",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "private": true,
   "type": "module",
   "description": "Proven Lab: the runbook, guides, commands, templates, MCP server and docs that let coding agents build on WordPress core APIs, WP-CLI and the Cloud AI API.",

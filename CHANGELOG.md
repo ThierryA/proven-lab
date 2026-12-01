@@ -4,6 +4,13 @@ Proven Lab uses one version for everything it ships: the `@provenlab/mcp` packag
 
 **To release:** `npm version minor` (or `patch` / `major`), add a section for the new version and date at the top of the list below, written from the commits since the last tag (`git log v<previous>..HEAD`), build, commit, and tag `v<version>`. This file is public: only released versions appear here.
 
+## 0.5.4 · 2026-12-01
+
+- Proven Lab is an open repository: the runbook, guides, commands, templates, MCP server and docs pipeline are at [github.com/ThierryA/proven-lab](https://github.com/ThierryA/proven-lab).
+- Fresher WP Engine docs in Proven Lab's docs search and a current Cloud AI API spec, refreshed alongside the WordPress and WP-CLI references.
+- WP Engine AI plugins: the guide now covers both connections (the site in **WP Engine AI**, the AI Connector in **Settings → Connectors**), checking `AiClient::isConfigured( 'wpengine' )` before showing an AI feature, the default models and fallback order, and the optional Connector Approval setting.
+- WP Engine MCP server: each person's WordPress account connection and its statuses (`connected`, `needs_reconnect`, `site_requires_https`), the `connect_url` to give the user, the HTTPS requirement for running Abilities (including on Local sites), and setup in Claude Desktop.
+
 ## 0.5.3 · 2026-12-01
 
 - WP Engine: agents use the WP Engine MCP server's current tools, `environment_bash` and `environment_file_read`, `environment_file_edit` and `environment_file_write`, with the install ID from `wpe_list_installs`. The guides now say that changes take effect immediately on the chosen environment (work on staging, back up before production), that sessions end after a few idle minutes, and that site content goes through Abilities first.
