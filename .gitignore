@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+corpus/raw
+corpus/wp/reference
+corpus/wp/extra
+packages/mcp-server/data
+.env
+.env.local
